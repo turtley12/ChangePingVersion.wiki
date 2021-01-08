@@ -1,2 +1,2 @@
  ### ChangePingVersion Wiki
-[Home](/home)
+[Home](/turtley12/ChangePingVersion/wiki/home)
