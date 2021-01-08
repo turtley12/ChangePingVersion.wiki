@@ -1,2 +1,2 @@
  ### ChangePingVersion Wiki
-ChangePingVersion by Turtley12
+[Home](/home)
