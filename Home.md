@@ -1,7 +1,13 @@
 # Welcome to the ChangePingVersion wiki!
-This is a small Minecraft plugin that changes the version message send to the client. You can see this version message in red. It apears where the player count normally is if your Minecraft client is older or newer than the versions that can connect to the server.
+This is a small Minecraft plugin that changes the version message send to the client. If your Minecraft client is newer or older than the versions that can connect to the server, then this message will display where the player count normally is.
 
 This can be useful if you do not want players on your server to know what server type you are using.
+
+## Permissions:
+
+| Permission | Description | Default |
+| ---------- | ----------- | ------- |
+| `changepingversion.update` | Players with this permission will get notified if there is an update available | operator |
 
 ## Configuration:
 This is the config file found at `/plugins/ChangePingVersion/config.yml`.
