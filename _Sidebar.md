@@ -1,5 +1,5 @@
  ### ChangePingVersion Wiki
-[Home ](/Turtley12/ChangePingVersion/wiki/home)
+[Home ](https://github.com/Turtley12/ChangePingVersion/wiki#welcome-to-the-changepingversion-wiki)
 
 [Permissions ](https://github.com/Turtley12/ChangePingVersion/wiki#permissions)
 
