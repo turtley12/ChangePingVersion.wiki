@@ -13,6 +13,8 @@ This can be useful if you do not want players on your server to know what server
 This is the config file found at `/plugins/ChangePingVersion/config.yml`.
 To change the plugin's default version message you can modify the version setting.
 Don't modify the config-version setting. In future updates if there is a change in the config the plugin might use this to find out what version of the config file you have.
+
+ChangePingVersion now supports color codes in the version message. The default color is still red.
 ~~~yaml
 ###################################################
 #  ChangePingVersion by Turtley12                 #
